@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bookkeeping-categorizer-starter"
+version = "1.0.0"
+description = "Open-source bank-feed merchant cleaner and YAML rule categorizer for QuickBooks & Xero."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0"]
+authors = [{ name = "Alex Lin", email = "hello@synccraftai.xyz" }]
+
+[project.scripts]
+bk-categorize = "bk_starter.cli:main"

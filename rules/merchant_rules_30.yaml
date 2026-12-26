@@ -1,0 +1,31 @@
+rules:
+  - { pattern: "STRIPE PAYOUT", account_code: "4000", account_name: "Sales Revenue" }
+  - { pattern: "SHOPIFY PAYOUT", account_code: "4000", account_name: "Sales Revenue" }
+  - { pattern: "PAYPAL TRANSFER", account_code: "4000", account_name: "Sales Revenue" }
+  - { pattern: "AWS", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "AMAZON WEB SERVICES", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "CLOUDFLARE", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "DIGITALOCEAN", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "VERCEL", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "GOOGLE CLOUD", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "HEROKU", account_code: "6120", account_name: "Cloud Infrastructure" }
+  - { pattern: "GITHUB", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "FIGMA", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "NOTION", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "SLACK", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "LINEAR", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "ATLASSIAN", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "HUBSPOT", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "ADOBE", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "OPENAI", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "ANTHROPIC", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "QUICKBOOKS", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "XERO", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "ZOOM", account_code: "6100", account_name: "Software & SaaS" }
+  - { pattern: "GUSTO", account_code: "6200", account_name: "Payroll & Wages" }
+  - { pattern: "META ADS", account_code: "6300", account_name: "Advertising" }
+  - { pattern: "GOOGLE ADS", account_code: "6300", account_name: "Advertising" }
+  - { pattern: "LINKEDIN ADS", account_code: "6300", account_name: "Advertising" }
+  - { pattern: "DELTA AIR", account_code: "6410", account_name: "Travel" }
+  - { pattern: "STARBUCKS", account_code: "6420", account_name: "Meals (50%)" }
+  - { pattern: "STRIPE FEE", account_code: "6500", account_name: "Merchant Fees" }
